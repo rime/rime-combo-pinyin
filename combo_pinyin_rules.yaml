@@ -51,8 +51,8 @@ algebra:
   - derive/^([bpmf])o$/$1uo/
   - derive/^([nl])ei$/$1uei/
   - derive/^([nlzcs])ong$/$1iong/
-  - derive/^([zcsr]h?)([aoe])/$1i$2/
-  - derive/^([zcsr]h?)e(ng?)$/$1i$2/
+  - derive/^([zcs]h|r)([aoe])/$1i$2/
+  - derive/^([zcs]h|r)e(ng?)$/$1i$2/
 
   # 缺省韻母與舌尖元音
   # 省略⟨u⟩
