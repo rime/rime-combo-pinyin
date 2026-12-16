@@ -1,6 +1,6 @@
 # 宮保拼音
 
-配方： ℞ **combo-pinyin**
+配方：℞ **`combo-pinyin`**
 
 [Rime](https://rime.im) 宮保拼音輸入方案
 
@@ -72,14 +72,18 @@
 
 ## 安裝
 
-[東風破](https://github.com/rime/plum) 安裝口令： `bash rime-install combo-pinyin`
+使用 [東風破 /plum/](https://github.com/rime/plum) 安裝：
 
-本方案依賴於Rime輸入法預設的
+```sh
+rime install combo-pinyin --frontend auto
+```
 
-  - [朙月拼音](https://github.com/rime/rime-luna-pinyin) ℞ **`luna-pinyin`**
+安裝後按需將方案加入方案列表並重新部署。更多用法，請參閱 [東風破](https://github.com/rime/plum)、[配方文檔](https://github.com/rime/home/wiki/Recipes)。更多配方見 [rime.im/recipes](https://rime.im/recipes/)。
 
 若要使用帶聲調輔碼的方案，可選配
 
   - [地球拼音](https://github.com/rime/rime-terra-pinyin) ℞ **`terra-pinyin`**
 
-授權條款：見 [LICENSE](LICENSE)
+## 授權條款
+
+見 [LICENSE](LICENSE)
